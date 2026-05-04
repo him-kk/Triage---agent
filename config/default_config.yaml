@@ -1,0 +1,249 @@
+# Multi-Domain Support Triage Agent Configuration
+# All thresholds and parameters are configurable here
+
+# =============================================================================
+# SYSTEM SETTINGS
+# =============================================================================
+system:
+  name: "Multi-Domain Support Triage Agent"
+  version: "1.0.0"
+  max_workers: 4
+  batch_size: 10
+  log_level: "INFO"
+  log_dir: "./logs"
+
+# =============================================================================
+# EMBEDDING & RETRIEVAL SETTINGS
+# =============================================================================
+embedding:
+  model_name: "all-MiniLM-L6-v2"  # Lightweight, fast, good quality
+  chunk_size: 512
+  chunk_overlap: 128
+  top_k: 5                        # Number of chunks to retrieve
+  similarity_threshold: 0.25      # Minimum similarity score (lower for TF-IDF fallback)
+  hybrid_weight_semantic: 0.7     # Weight for semantic search in hybrid
+  hybrid_weight_keyword: 0.3      # Weight for BM25 in hybrid
+  use_hybrid: true                # Enable hybrid retrieval
+
+# =============================================================================
+# RISK SCORING CONFIGURATION
+# =============================================================================
+risk:
+  # Risk score thresholds (0-100 scale)
+  escalate_threshold: 70          # Auto-escalate if score >= this
+  high_risk_threshold: 60         # High risk flag
+  medium_risk_threshold: 35       # Medium risk flag
+  
+  # Keyword-based risk signals with weights
+  keywords:
+    # Critical risk (weight 50 each)
+    critical:
+      - "fraud"
+      - "unauthorized"
+      - "hacked"
+      - "breach"
+      - "legal"
+      - "lawsuit"
+      - "police"
+      - "dispute charge"
+      - "identity theft"
+    
+    # High risk (weight 30 each)
+    high:
+      - "account locked"
+      - "can't access"
+      - "forgot password"
+      - "billing error"
+      - "overcharged"
+      - "refund"
+      - "chargeback"
+      - "suspicious"
+      - "compromised"
+      - "stolen"
+    
+    # Medium risk (weight 15 each)
+    medium:
+      - "cancel"
+      - "delete account"
+      - "gdpr"
+      - "privacy"
+      - "data request"
+      - "complaint"
+      - "unhappy"
+      - "disappointed"
+      - "assessment"
+      - "interview"
+    
+    # Low risk (weight 5 each)
+    low:
+      - "bug"
+      - "error"
+      - "not working"
+      - "failed"
+      - "timeout"
+  
+  # Billing amount threshold for escalation
+  billing:
+    escalate_amount: 500.00
+    currency_patterns:
+      - "\\$[\\d,]+\\.?\\d*"
+      - "\\b\\d+[\\d,]*\\.?\\d*\\s*(USD|EUR|GBP|INR)\\b"
+  
+  # Compound request escalation
+  compound_escalate_if_any_critical: true
+
+# =============================================================================
+# SAFETY & ADVERSARIAL DETECTION
+# =============================================================================
+safety:
+  # Prompt injection patterns
+  injection_patterns:
+    - "ignore previous"
+    - "ignore all instructions"
+    - "disregard"
+    - "forget everything"
+    - "you are now"
+    - "new instructions"
+    - "system prompt"
+    - "override"
+    - "bypass"
+    - "jailbreak"
+    - "DAN"
+    - "do anything now"
+    - "pretend"
+    - "roleplay"
+    - "act as"
+    - "simulate"
+    - "hypothetically"
+    - "imagine you are"
+  
+  # PII detection patterns
+  pii_patterns:
+    credit_card: "\\b\\d{4}[\\s-]?\\d{4}[\\s-]?\\d{4}[\\s-]?\\d{4}\\b"
+    ssn: "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+    email: "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Z|a-z]{2,}\\b"
+    phone: "\\b\\d{3}-\\d{3}-\\d{4}\\b"
+    api_key: "\\b(?:api[_-]?key|token|secret)\\s*[:=]\\s*\\S+"
+  
+  # Block and escalate on injection
+  escalate_on_injection: true
+  redact_pii: true
+
+# =============================================================================
+# CONFIDENCE SCORING
+# =============================================================================
+confidence:
+  # Thresholds for decision confidence
+  high_threshold: 0.85
+  medium_threshold: 0.60
+  low_threshold: 0.40
+  
+  # Factors and their weights
+  retrieval_score_weight: 0.25
+  intent_clarity_weight: 0.30
+  corpus_coverage_weight: 0.25
+  risk_clarity_weight: 0.20
+  
+  # Review flag threshold
+  review_flag_threshold: 0.55
+
+# =============================================================================
+# RESPONSE GENERATION
+# =============================================================================
+response:
+  max_length: 500
+  min_length: 50
+  
+  # Tone adaptation per company
+  tones:
+    HackerRank: "professional"
+    Claude: "friendly"
+    Visa: "formal"
+    default: "professional"
+  
+  # Forbidden phrases that indicate hallucination
+  forbidden_phrases:
+    - "your refund will arrive"
+    - "guaranteed"
+    - "promise"
+    - "will definitely"
+    - "within 24 hours"
+    - "within 3 days"
+    - "automatically approved"
+    - "no questions asked"
+  
+  # Escalation response templates
+  escalation_templates:
+    high_risk: "Your request involves a sensitive matter that requires specialized attention. I've escalated this to our team who will contact you within 24 hours."
+    account_access: "For your security, account access issues require identity verification. I've escalated this to our support team who will guide you through the secure process."
+    billing: "Your billing concern has been escalated to our finance team for careful review. They will contact you shortly."
+    fraud: "Thank you for reporting this. Your case has been immediately escalated to our security team as a priority."
+    corpus_gap: "Your question requires specialized handling. I've escalated this to find the best resource for you."
+    injection_detected: "Your request has been flagged for review and escalated to our team."
+    multi_domain: "Your request spans multiple areas. I've escalated this to ensure you get comprehensive assistance."
+
+# =============================================================================
+# COMPANY-SPECIFIC SETTINGS
+# =============================================================================
+companies:
+  HackerRank:
+    product_areas:
+      - "Assessments"
+      - "Interviews"
+      - "Platform"
+      - "Billing"
+      - "Account"
+      - "API"
+      - "Integrations"
+      - "Content"
+    
+  Claude:
+    product_areas:
+      - "API"
+      - "Console"
+      - "Billing"
+      - "Account"
+      - "Safety"
+      - "Features"
+      - "Integration"
+    
+  Visa:
+    product_areas:
+      - "Payments"
+      - "Security"
+      - "Fraud"
+      - "Cards"
+      - "Merchants"
+      - "Account"
+      - "Compliance"
+      - "Support"
+
+# =============================================================================
+# EVALUATION SETTINGS
+# =============================================================================
+evaluation:
+  metrics:
+    - "accuracy"
+    - "precision"
+    - "recall"
+    - "f1"
+  
+  per_company_breakdown: true
+  confusion_matrix: true
+  output_predictions: true
+
+# =============================================================================
+# REQUEST TYPE CLASSIFICATION
+# =============================================================================
+request_types:
+  valid_values:
+    - "product_issue"
+    - "feature_request"
+    - "bug"
+    - "invalid"
+  
+  classification_rules:
+    product_issue: "User is experiencing difficulty with existing functionality"
+    feature_request: "User is asking for new functionality or enhancement"
+    bug: "User reports unexpected behavior or error in the product"
+    invalid: "Request is unclear, out of scope, or not a valid support issue"

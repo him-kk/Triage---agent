@@ -1,0 +1,15 @@
+Getting Started with HackerRank
+
+Welcome to HackerRank! This guide will help you get started with our platform.
+
+Creating an Account
+To create a HackerRank account, visit hackerrank.com and click Sign Up. You can sign up using your email, Google, or GitHub account. After signing up, you'll receive a verification email. Click the link to verify your account.
+
+Dashboard Overview
+Your dashboard shows your progress, upcoming assessments, and recommended challenges. Use the navigation bar to access different sections: Practice, Compete, Jobs, and Leaderboard.
+
+Taking Assessments
+When invited to an assessment, you'll receive an email with a link. Click the link to start. Make sure you have a stable internet connection and a compatible browser (Chrome, Firefox, Safari, or Edge).
+
+Supported Browsers
+We recommend using the latest versions of Chrome, Firefox, Safari, or Microsoft Edge. Internet Explorer is not supported.

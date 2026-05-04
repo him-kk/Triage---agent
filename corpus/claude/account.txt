@@ -1,0 +1,25 @@
+Claude Account Management
+
+Account Settings
+Manage your account at claude.ai/settings. You can update your email, password, and profile information.
+
+Forgot Password
+Click "Forgot Password" on the login page. We'll send a reset link to your email. Links expire in 24 hours.
+
+Two-Factor Authentication
+Enable 2FA in Security Settings for added protection. We recommend using an authenticator app.
+
+Account Security
+- Never share your API keys
+- Use environment variables for keys in code
+- Rotate keys regularly
+- Monitor for unusual usage patterns
+
+Organization Management
+Team and Enterprise admins can manage members, set usage limits, and configure security policies in the Admin Dashboard.
+
+Data and Privacy
+Your conversations are used to improve Claude's performance. You can delete conversation history in your account settings. For Enterprise accounts, data handling is governed by your agreement.
+
+Deleting Your Account
+To delete your account, go to Settings > Account > Delete. This will remove all your data and conversations. Active subscriptions must be canceled first.

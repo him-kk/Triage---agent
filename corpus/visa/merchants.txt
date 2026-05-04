@@ -1,0 +1,39 @@
+Visa Merchant Services
+
+Accepting Visa Payments
+Merchants can accept Visa payments through:
+- Point-of-sale (POS) terminals
+- Online payment gateways
+- Mobile payment solutions
+- Contactless readers
+
+Merchant Fees
+Merchants pay interchange fees and assessment fees for each transaction. Fees vary based on:
+- Card type (debit vs credit)
+- Transaction type (in-person vs online)
+- Merchant category
+- Processing volume
+
+Payment Gateway Integration
+To accept Visa online, integrate a certified payment gateway. Major providers include Stripe, Square, Adyen, and PayPal. The gateway handles authorization and settlement.
+
+PCI Compliance
+Merchants handling card data must comply with PCI DSS (Payment Card Industry Data Security Standard). Requirements include:
+- Secure network infrastructure
+- Cardholder data protection
+- Vulnerability management
+- Access control measures
+- Regular monitoring and testing
+
+Chargebacks
+A chargeback occurs when a cardholder disputes a transaction. The merchant may be required to provide evidence that the transaction was valid. Excessive chargebacks can result in penalties or loss of processing privileges.
+
+Visa Direct
+Visa Direct enables real-time push payments to cards. Use cases include:
+- P2P transfers
+- Gig economy payouts
+- Insurance claims
+- Refunds
+
+Merchant Support
+Visa provides dispute resolution tools, fraud management solutions, and analytics through the Visa Merchant Center.

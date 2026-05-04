@@ -1,0 +1,26 @@
+HackerRank Billing and Subscriptions
+
+Plans and Pricing
+HackerRank offers several plans:
+- Individual: Free access to practice challenges
+- Interviewer: For small teams conducting interviews
+- Team: For growing teams with collaboration features
+- Enterprise: Full-featured plan with advanced analytics and support
+
+Upgrading Your Plan
+To upgrade, go to Settings > Billing and select your desired plan. You can pay monthly or annually (annual plans include a discount).
+
+Payment Methods
+We accept major credit cards (Visa, Mastercard, American Express) and PayPal. For Enterprise plans, we also support invoice-based payment.
+
+Billing Cycle
+Your billing cycle starts on the day you upgrade. You'll be charged automatically on the same day each month or year.
+
+Invoices
+Invoices are available in Settings > Billing > Invoices. You can download PDFs or export to CSV.
+
+Canceling Your Subscription
+To cancel, go to Settings > Billing and click Cancel Subscription. You'll continue to have access until the end of your billing period. No partial refunds are provided.
+
+Refund Policy
+Refunds are handled on a case-by-case basis. Contact billing@hackerrank.com with your account details and reason for the refund request.

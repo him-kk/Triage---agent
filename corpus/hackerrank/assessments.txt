@@ -1,0 +1,30 @@
+HackerRank Assessments Guide
+
+About Assessments
+HackerRank assessments are used by companies to evaluate technical skills. They may include coding challenges, multiple-choice questions, and project-based tasks.
+
+Before the Assessment
+- Test your setup using the compatibility check
+- Ensure your camera and microphone work (if required)
+- Find a quiet, well-lit location
+- Have your ID ready for verification
+
+During the Assessment
+- Read all instructions carefully
+- You can usually skip questions and return to them later
+- Use the built-in code editor with syntax highlighting
+- Run test cases before submitting
+- Monitor the timer in the top-right corner
+
+Proctoring and Plagiarism Detection
+Some assessments use proctoring to ensure integrity. This may include webcam monitoring, screen recording, and plagiarism detection. Attempts to cheat will be flagged and reported to the hiring company.
+
+Technical Issues During Assessment
+If you experience technical issues during an assessment:
+1. Refresh the page - your progress is usually saved
+2. Try a different browser
+3. Check your internet connection
+4. Contact support with the assessment ID if problems persist
+
+Assessment Results
+Results are typically sent to the inviting company, not directly to candidates. Contact your recruiter for your results.

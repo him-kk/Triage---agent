@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+pydantic>=2.0.0
+pyyaml>=6.0
+scikit-learn>=1.3.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# CLI and display
+rich>=13.0.0
+
+# Optional: For web scraping corpus
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional: For async processing
+aiohttp>=3.8.0
+
+# Evaluation
+matplotlib>=3.7.0

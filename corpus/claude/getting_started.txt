@@ -1,0 +1,23 @@
+Getting Started with Claude
+
+What is Claude?
+Claude is an AI assistant created by Anthropic. It can help with writing, analysis, coding, math, and many other tasks through natural conversation.
+
+Accessing Claude
+You can access Claude through:
+- The web interface at claude.ai
+- The Claude mobile app (iOS and Android)
+- The Claude API for developers
+- Slack integration (Claude for Work)
+
+Creating an Account
+Sign up at claude.ai with your email address. You'll need to verify your email before you can start using Claude. Some regions may have waitlists.
+
+Starting a Conversation
+Click "New Chat" to start a conversation. Type your question or task in the input box. Claude works best with clear, specific instructions.
+
+Conversation Tips
+- Be specific about what you want
+- Provide context and examples
+- Break complex tasks into smaller steps
+- Use the upload button to share files (images, PDFs, text files)

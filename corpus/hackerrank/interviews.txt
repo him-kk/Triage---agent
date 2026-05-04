@@ -1,0 +1,22 @@
+HackerRank Interview Products
+
+CodePair
+CodePair is our live interviewing platform. It allows interviewers and candidates to collaborate on code in real-time. Features include:
+- Real-time collaborative code editor
+- Video and audio communication
+- Drawing mode for whiteboard-style questions
+- Pre-loaded question library
+- Candidate replay for review
+
+Interview Preparation
+To prepare for a HackerRank interview:
+- Practice on our platform beforehand
+- Test your camera, microphone, and internet
+- Join the interview room a few minutes early
+- Have a backup communication method ready
+
+Interview Studio
+Interview Studio allows companies to create structured interview experiences with custom questions, evaluation rubrics, and automated scheduling.
+
+Recording and Privacy
+Interview sessions may be recorded for review purposes. Candidates are notified before recording begins. Recordings are stored securely and access is limited to authorized hiring team members.

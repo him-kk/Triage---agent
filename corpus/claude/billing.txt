@@ -1,0 +1,28 @@
+Claude Billing and Plans
+
+Available Plans
+- Free: Limited access to Claude.ai with usage caps
+- Pro: $20/month - Higher usage limits, priority access
+- Team: $25/user/month - Team collaboration features
+- Enterprise: Custom pricing - SSO, audit logs, dedicated support
+
+API Pricing
+API usage is pay-per-token:
+- Input tokens: Text you send to Claude
+- Output tokens: Text Claude generates
+- Pricing varies by model capability
+
+Monitoring Usage
+Track your usage in the Console dashboard. Set up billing alerts to avoid unexpected charges.
+
+Payment Methods
+We accept major credit cards and ACH transfers for Enterprise accounts.
+
+Invoices
+Download invoices from the Console > Billing section. Invoices are generated monthly.
+
+Upgrading or Downgrading
+Change your plan in Account Settings. Changes take effect at the next billing cycle. Downgrading may reduce your usage limits.
+
+Canceling
+Cancel your subscription in Account Settings. You'll retain access until the end of your billing period. API keys remain active for free-tier limits.

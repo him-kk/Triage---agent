@@ -1,0 +1,30 @@
+Claude Safety and Usage Policies
+
+Content Policy
+Claude will not generate:
+- Hate speech or discriminatory content
+- Instructions for violence or illegal activities
+- Sexually explicit content involving minors
+- Malware or exploits
+
+Handling Refusals
+If Claude declines a request, it's because the request violates our safety guidelines. Rephrasing the request won't change the outcome if the underlying intent remains problematic.
+
+Reporting Issues
+If you encounter harmful outputs or safety issues, report them through the feedback button in the interface or email safety@anthropic.com.
+
+Privacy Practices
+- Conversations may be reviewed for safety and quality
+- We don't sell your personal data
+- Enterprise conversations are handled per your agreement
+- You can delete your conversation history
+
+Responsible AI Use
+When using Claude:
+- Review outputs before using them in critical applications
+- Don't rely on Claude for medical, legal, or financial advice without verification
+- Be aware that Claude can make mistakes
+- Attribute AI-generated content appropriately
+
+Constitutional AI
+Claude is trained using Constitutional AI, a method that aligns the model with human values through principle-based training rather than exhaustive rule lists.

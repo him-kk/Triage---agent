@@ -1,0 +1,30 @@
+HackerRank API Documentation
+
+Getting Started with the API
+The HackerRank API allows you to integrate our platform with your systems. API access is available on Team and Enterprise plans.
+
+Authentication
+All API requests require an API key. Generate your key in Settings > API. Include the key in the Authorization header: Authorization: Bearer YOUR_API_KEY.
+
+Rate Limits
+Rate limits vary by plan:
+- Interviewer: 100 requests/hour
+- Team: 500 requests/hour
+- Enterprise: 2000 requests/hour
+
+If you exceed the rate limit, you'll receive a 429 Too Many Requests response.
+
+Common Endpoints
+- GET /v1/tests - List all assessments
+- POST /v1/tests - Create a new assessment
+- GET /v1/candidates - List candidates
+- GET /v1/reports/:id - Get candidate report
+
+Webhooks
+Configure webhooks to receive real-time notifications about assessment events. Webhooks can be set up in Settings > Integrations > Webhooks.
+
+Error Handling
+The API returns standard HTTP status codes. 4xx errors indicate client issues, while 5xx errors indicate server problems. Retry requests with exponential backoff for 5xx errors.
+
+SDKs and Libraries
+Official SDKs are available for Python, JavaScript, and Java. Community-supported libraries exist for other languages.

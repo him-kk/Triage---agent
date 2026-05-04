@@ -1,0 +1,30 @@
+Claude Features and Capabilities
+
+Document Analysis
+Upload PDFs, Word documents, images, and text files for Claude to analyze. Claude can summarize, extract information, answer questions about documents, and compare multiple files.
+
+Code Assistance
+Claude can help with:
+- Writing and debugging code
+- Explaining code functionality
+- Translating between programming languages
+- Generating test cases
+- Code review and optimization
+
+Creative Writing
+Claude can assist with drafting emails, essays, stories, poems, and marketing copy. Provide style guidelines and examples for best results.
+
+Data Analysis
+Upload CSV or Excel files for analysis. Claude can calculate statistics, identify trends, create visualizations (through code), and generate insights.
+
+Math and Reasoning
+Claude handles mathematical problems, logical puzzles, and step-by-step reasoning. For complex math, ask Claude to show its work.
+
+Multilingual Support
+Claude understands and responds in many languages, including Spanish, French, German, Chinese, Japanese, and more. Quality may vary for less common languages.
+
+Context Window
+Claude can process up to 200K tokens (approximately 150,000 words) in a single conversation, allowing for analysis of long documents and extended discussions.
+
+Artifacts
+Claude can create and modify artifacts - self-contained content like code snippets, documents, and web pages that appear in a dedicated window alongside the chat.

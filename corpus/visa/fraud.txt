@@ -1,0 +1,32 @@
+Visa Fraud Prevention and Reporting
+
+Reporting Fraud
+If you suspect fraud on your Visa card:
+1. Contact your card issuer immediately (number on back of card)
+2. Report to local law enforcement if identity theft is involved
+3. File a report with relevant authorities
+4. Monitor your credit reports
+
+Types of Fraud
+- Card-present fraud: Stolen or counterfeit cards used in person
+- Card-not-present fraud: Unauthorized online or phone transactions
+- Identity theft: Someone opens accounts using your information
+- Account takeover: Fraudster gains access to your existing accounts
+- Skimming: Devices steal card data at ATMs or terminals
+
+Visa's Zero Liability Policy
+Visa's Zero Liability policy means you won't be held responsible for unauthorized charges made with your card or account information. Report unauthorized charges promptly.
+
+Fraud Prevention Tips
+- Sign up for transaction alerts
+- Review statements monthly
+- Use secure networks for online transactions
+- Don't save card details on unfamiliar websites
+- Shred documents containing card information
+- Use virtual card numbers for online shopping when available
+
+After Fraud is Reported
+Your issuer will investigate and may issue a provisional credit during the investigation. Keep all documentation related to the fraud. The investigation typically takes 5-10 business days.
+
+EMV Chip Technology
+Chip cards generate unique codes for each transaction, making copied data useless for future transactions. Always insert your chip rather than swiping when possible.

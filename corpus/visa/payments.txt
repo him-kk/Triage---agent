@@ -1,0 +1,30 @@
+Visa Payment Services
+
+How Visa Payments Work
+When you use your Visa card, the transaction flows through several steps: authorization, clearing, and settlement. Visa facilitates communication between your bank (issuer) and the merchant's bank (acquirer).
+
+Card-Not-Present Transactions
+For online and phone transactions, merchants use additional security measures:
+- Address Verification Service (AVS)
+- Card Verification Value (CVV2)
+- 3D Secure authentication (Verified by Visa)
+
+Contactless Payments
+Tap your card or device on the reader for quick, secure transactions. Contactless payments use NFC technology and are protected by the same security as chip transactions.
+
+Payment Security
+Visa uses multiple layers of security:
+- Tokenization replaces card numbers with unique tokens
+- Encryption protects data in transit
+- Fraud monitoring systems analyze transaction patterns
+- Zero Liability policy protects against unauthorized charges
+
+Cross-Border Payments
+Visa enables payments in different currencies. Exchange rates are determined by your card issuer. Foreign transaction fees may apply depending on your card terms.
+
+Dispute Resolution
+If you have a dispute with a merchant:
+1. First try to resolve directly with the merchant
+2. If unresolved, contact your card issuer
+3. The issuer may initiate a chargeback process
+4. Provide documentation to support your claim

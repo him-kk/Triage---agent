@@ -1,0 +1,37 @@
+Claude API Documentation
+
+Overview
+The Claude API allows developers to integrate Claude's capabilities into their applications. The API uses standard HTTP requests and returns JSON responses.
+
+Getting API Access
+1. Create an account at console.anthropic.com
+2. Navigate to the API Keys section
+3. Generate a new API key
+4. Store your key securely - it won't be shown again
+
+Authentication
+Include your API key in the x-api-key header of every request.
+
+API Models
+Available models include:
+- claude-3-opus: Most capable model for complex tasks
+- claude-3-sonnet: Balanced performance and speed
+- claude-3-haiku: Fastest model for simple tasks
+
+Rate Limits
+Rate limits depend on your plan:
+- Free trial: Limited requests
+- Build plan: 50 requests/minute
+- Scale plan: Custom limits
+
+If you exceed rate limits, you'll receive a 429 error. Contact support to increase your limits.
+
+Usage and Pricing
+API usage is billed based on input and output tokens. Pricing varies by model. Monitor your usage in the Console dashboard.
+
+Prompt Engineering
+For best results:
+- Be clear and specific in your prompts
+- Use XML tags to structure complex inputs
+- Set max_tokens to control response length
+- Use system prompts to set behavior

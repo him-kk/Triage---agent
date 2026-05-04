@@ -1,0 +1,22 @@
+HackerRank Account Management
+
+Resetting Your Password
+If you forgot your password, click "Forgot Password" on the login page. Enter your email and we'll send a reset link. The link expires in 24 hours.
+
+Account Locked
+Your account may be locked after multiple failed login attempts. Wait 30 minutes and try again, or reset your password. If still locked, contact support.
+
+Two-Factor Authentication
+Enable 2FA in Settings > Security for added protection. We support authenticator apps and SMS. If you lose access to your 2FA method, contact support with proof of identity.
+
+Deleting Your Account
+To delete your account, go to Settings > Account > Delete Account. This action is irreversible and will remove all your data, including submissions and progress. Active subscriptions must be canceled first.
+
+Profile Settings
+Update your profile information in Settings > Profile. You can add your photo, bio, skills, and social links.
+
+Account Security Tips
+- Use a strong, unique password
+- Enable two-factor authentication
+- Don't share your login credentials
+- Be cautious of phishing emails pretending to be from HackerRank

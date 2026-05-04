@@ -1,0 +1,24 @@
+Visa Security Features
+
+Chip Technology
+Visa chip cards contain embedded microprocessors that generate unique transaction codes for each purchase, making counterfeiting extremely difficult.
+
+Tokenization
+Visa Token Service replaces sensitive card data with unique digital identifiers (tokens). Merchants store tokens instead of actual card numbers, reducing breach risk.
+
+Biometric Authentication
+Visa supports fingerprint, facial recognition, and other biometric methods for authentication, providing convenience without sacrificing security.
+
+Real-Time Fraud Monitoring
+Visa's advanced AI systems monitor transactions in real-time, looking for unusual patterns that may indicate fraud. Suspicious transactions may be blocked or flagged for verification.
+
+3D Secure
+Verified by Visa (3D Secure) adds an extra layer of security for online transactions. Cardholders verify their identity with a one-time password or biometric check.
+
+Security Best Practices
+- Never share your PIN or CVV
+- Monitor your statements regularly
+- Set up transaction alerts
+- Report lost or stolen cards immediately
+- Use strong, unique passwords for online banking
+- Be cautious of phishing emails and calls
